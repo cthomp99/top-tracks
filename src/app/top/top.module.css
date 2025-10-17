@@ -1,0 +1,153 @@
+.container {
+  padding: 32px;
+}
+
+.title {
+  font-family: var(--font-josefin-sans);
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: var(--color-foreground);
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.select {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.15);
+}
+
+.top50Link {
+  color: var(--color-accent-2);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.top50Link:hover {
+  text-decoration: underline;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 48px 80px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--color-neutral);
+  border-radius: 12px;
+}
+
+.rank {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-accent-2);
+  text-align: center;
+}
+
+.art {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.artists {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.release {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.artistsPanel {
+  background: rgba(30,30,36,0.3);
+  border: 1px solid rgba(68,65,64,0.4);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.subtitle {
+  font-family: var(--font-josefin-sans);
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--color-foreground);
+}
+
+.artistList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.artistItem {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.artistName {
+  font-weight: 600;
+}
+
+.artistCount {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* genre styles removed */
+
+@media (prefers-color-scheme: dark) {
+  .item {
+    border-color: rgba(255,255,255,0.14);
+  }
+  .artistsPanel {
+    background: rgba(105, 105, 120, 0.4);
+    border-color: rgba(68,65,64,0.5);
+  }
+}
+
+
