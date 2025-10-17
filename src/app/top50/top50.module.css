@@ -151,14 +151,104 @@
   }
 }
 
+/* iOS and mobile responsive design */
 @media (max-width: 768px) {
-  .grid2 {
-    grid-template-columns: 1fr;
+  .container {
+    padding: 16px;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
   }
   
   .controls {
     flex-direction: column;
     gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .grid2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .artistsPanel {
+    order: -1; /* Move artists panel to top on mobile */
+  }
+  
+  .item {
+    grid-template-columns: 35px 50px 1fr;
+    gap: 10px;
+    padding: 8px;
+  }
+  
+  .art {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .rank {
+    font-size: 0.9rem;
+  }
+  
+  .name {
+    font-size: 0.85rem;
+    line-height: 1.3;
+  }
+  
+  .artists {
+    font-size: 0.75rem;
+  }
+  
+  .release {
+    font-size: 0.7rem;
+  }
+}
+
+/* iOS specific optimizations */
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+  
+  .title {
+    font-size: 1.3rem;
+  }
+  
+  .item {
+    grid-template-columns: 30px 45px 1fr;
+    gap: 8px;
+    padding: 6px;
+  }
+  
+  .art {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .rank {
+    font-size: 0.85rem;
+  }
+  
+  .name {
+    font-size: 0.8rem;
+  }
+  
+  .artists {
+    font-size: 0.7rem;
+  }
+  
+  .release {
+    font-size: 0.65rem;
+  }
+  
+  .artistName {
+    font-size: 0.85rem;
+  }
+  
+  .artistCount {
+    font-size: 0.75rem;
   }
 }
 

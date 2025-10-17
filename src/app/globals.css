@@ -1,9 +1,9 @@
 :root {
   /* New palette */
-  --color-accent: #E54B4B;     /* Imperial red */
+  --color-accent: #270722;     /* Imperial red */
   --color-accent-2: #FFA987;   /* Atomic tangerine */
   --color-foreground: #F7EBE8; /* Seashell */
-  --color-neutral: #444140;    /* Jet */
+  --color-neutral: #ededf4;    /* Jet */
   --color-background: #1E1E24; /* Raisin black */
 
   --background: var(--color-background);
@@ -22,6 +22,23 @@ body {
   font-family: var(--font-open-sans), Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  /* iOS specific optimizations */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Allow text selection for content areas */
+a, p, h1, h2, h3, h4, h5, h6, span, div {
+  -webkit-user-select: text;
+  -khtml-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
 }
 
 * {
