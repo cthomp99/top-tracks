@@ -3,7 +3,7 @@ import styles from "./page.module.css";
 import Link from "next/link";
 import SignInButton from "./SignInButton";
 import { getServerSession } from "next-auth";
-import { authOptions } from "./api/auth/[...nextauth]/route";
+import { authOptions } from "@/lib/auth";
 
 export default async function Home() {
   const session = await getServerSession(authOptions);

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
-import { authOptions } from "../auth/[...nextauth]/route";
+import { authOptions } from "@/lib/auth";
 
 type SpotifyImage = { url: string; width: number; height: number };
 type SpotifyArtist = { id: string; name: string; images?: SpotifyImage[]; external_urls?: { spotify: string } };
